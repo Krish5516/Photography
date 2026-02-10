@@ -1,0 +1,6 @@
+-- Add missing columns to clients table
+ALTER TABLE `clients` 
+ADD COLUMN `city` VARCHAR(100) NULL DEFAULT NULL AFTER `address`,
+ADD COLUMN `state` VARCHAR(100) NULL DEFAULT NULL AFTER `city`,
+ADD COLUMN `zip` VARCHAR(20) NULL DEFAULT NULL AFTER `state`,
+ADD COLUMN `country` VARCHAR(100) NULL DEFAULT NULL AFTER `zip`; 
